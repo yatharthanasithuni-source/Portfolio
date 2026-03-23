@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Your Name | Portfolio</title>
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body{
+  background:#0f172a;
+  color:#fff;
+}
+
+/* NAVBAR */
+nav{
+  display:flex;
+  justify-content:space-between;
+  padding:20px 50px;
+  background:#020617;
+  position:sticky;
+  top:0;
+}
+
+nav h1{
+  color:#38bdf8;
+}
+
+nav a{
+  color:#fff;
+  margin-left:20px;
+  text-decoration:none;
+}
+
+/* HERO */
+.hero{
+  height:90vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+
+.hero h2{
+  font-size:40px;
+}
+
+.hero span{
+  color:#38bdf8;
+}
+
+.hero p{
+  margin-top:10px;
+  color:#94a3b8;
+}
+
+.btn{
+  margin-top:20px;
+  padding:10px 20px;
+  background:#38bdf8;
+  color:#000;
+  border:none;
+  cursor:pointer;
+  border-radius:5px;
+}
+
+/* SECTIONS */
+section{
+  padding:60px 50px;
+}
+
+/* SKILLS */
+.skills span{
+  display:inline-block;
+  margin:10px;
+  padding:10px;
+  background:#1e293b;
+  border-radius:5px;
+}
+
+/* PROJECTS */
+.project{
+  background:#1e293b;
+  padding:20px;
+  margin:15px 0;
+  border-radius:10px;
+  transition:0.3s;
+}
+
+.project:hover{
+  transform:scale(1.05);
+}
+
+/* CONTACT */
+.contact{
+  text-align:center;
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:20px;
+  background:#020617;
+  margin-top:20px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <h1>Your Name</h1>
+  <div>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <h2>Hello, I'm <span>Your Name</span></h2>
+  <p>Surveying Science Student | Architectural Drafter | Tech Innovator</p>
+  <button class="btn">Hire Me</button>
+</div>
+
+<!-- ABOUT -->
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a Surveying Science student with skills in architectural drafting,
+    Python, C programming, AI, and robotics. I am passionate about combining
+    engineering and technology to build smart solutions.
+  </p>
+</section>
+
+<!-- SKILLS -->
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="skills">
+    <span>AutoCAD</span>
+    <span>Surveying</span>
+    <span>Python</span>
+    <span>C</span>
+    <span>AI</span>
+    <span>Robotics</span>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+  <h2>Projects</h2>
+
+  <div class="project">
+    <h3>Smart Surveying Concept</h3>
+    <p>AI & robotics idea to improve land surveying efficiency.</p>
+  </div>
+
+  <div class="project">
+    <h3>Architectural Drafting</h3>
+    <p>Designed house plans using AutoCAD.</p>
+  </div>
+
+  <div class="project">
+    <h3>Programming Projects</h3>
+    <p>Python & C programs for logic and system development.</p>
+  </div>
+
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="contact">
+  <h2>Contact Me</h2>
+  <p>Email: your@email.com</p>
+  <p>LinkedIn: linkedin.com/in/yourname</p>
+</section>
+
+<footer>
+  <p>© 2026 Your Name</p>
+</footer>
+
+</body>
+</html>
